@@ -1,1 +1,0 @@
-I'm a CS major with Intelligence & Theory threads. 
