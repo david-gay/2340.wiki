@@ -1,1 +1,1 @@
-[Dimitar Pankov]
+[Dimitar Pankov](https://github.com/david-gay/2340/wiki/Dimitar-Pankov)
