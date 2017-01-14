@@ -1,5 +1,0 @@
-[Blake Harper]()  
-[David Gay](https://github.com/david-gay/2340/wiki/Who%27s-Who/)  
-[Dimitar Pankov]()  
-[Susannah Doss]()  
-[Thor Keller]()  
